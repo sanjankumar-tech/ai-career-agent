@@ -22,3 +22,4 @@ FastAPI, Google Gemini, React and PostgreSQL.
 ## Project Status
 
 Day 1 - Project initialization.
+Day 2 - Setup FastAPI and backend
