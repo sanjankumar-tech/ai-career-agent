@@ -23,3 +23,4 @@ FastAPI, Google Gemini, React and PostgreSQL.
 
 Day 1 - Project initialization.
 Day 2 - Setup FastAPI and backend
+Day 3 - resume upload  apigt
